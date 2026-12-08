@@ -19,3 +19,10 @@
    ./minesweeper
    ```
 3. Enter row and column numbers between `1` and `8` separated by a space (e.g., `3 5`) to reveal cells. Reveal all 54 safe cells without hitting a mine to win!
+
+## Screenshots
+<img width="366" height="220" alt="Ekran görüntüsü 2026-12-08 220936" src="https://github.com/user-attachments/assets/512b35a3-0d5d-4e2d-976a-209ee3dad5e7" />
+
+<img width="401" height="240" alt="Ekran görüntüsü 2026-12-08 221007" src="https://github.com/user-attachments/assets/5a3b4441-beb8-436f-b479-573e3d3e9c52" />
+
+<img width="177" height="220" alt="Ekran görüntüsü 2026-12-08 221106" src="https://github.com/user-attachments/assets/9a227344-6110-43af-afcc-06bee14495e8" />
